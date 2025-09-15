@@ -1,0 +1,38 @@
+[
+  {
+    "id": "story1",
+    "title": "Aik Pur-asraar Jungle Ka Safar",
+    "author": "Ahmed Ali",
+    "date": "2024-09-01",
+    "image": "https://via.placeholder.com/400x250/FF6347/FFFFFF?text=Story+Image+1",
+    "excerpt": "Aik naujawan mohim-jo aik qadeem jungle ki gehraiyon mein qadam rakhta hai, jahan usay an-kahi makhlooqat aur chhupe hue raazon ka saamna karna parta hai. Yeh safar us ki zindagi badal deta hai.",
+    "content": "Aik khoobsurat subah, Ahmed ne faisla kiya ke woh us pur-asraar jungle ko daryaft karega jis ke bare mein us ne bachpan se kahaniyan sun rakhi thin. Us ka dil josh se dhadak raha tha, lekin us ke saath aik ajeeb si ghabrahat bhi thi. Jaise hi woh jungle mein dakhil hua, oonche darakhton ne suraj ki roshni ko rok liya aur har taraf aik gehri khamoshi chha gayi. Usay laga jaise koi us par nazar rakhe hue hai... <br><br>Us ne chalna jari rakha aur jald hi usay aik choti si nadi mili jo crystal ki tarah saaf pani baha rahi thi. Nadi ke kinare aik qadeem mandir ke khandarat the, jo sadiyon se jungle ki aaghosh mein chhupe hue the. Ahmed ne khandarat ke andar qadam rakha aur wahan usay aik pur-asraar naqsha mila jo aik qadeem khazane ki taraf ishara kar raha tha. Is lamhe, usay ehsas hua ke yeh safar sirf aik mohim-joee nahin balkay aik aisi daryaft thi jo us ki qismat badal degi."
+  },
+  {
+    "id": "story2",
+    "title": "Gumshuda Shehar Ki Talaash",
+    "author": "Sara Khan",
+    "date": "2024-08-28",
+    "image": "https://via.placeholder.com/400x250/4682B4/FFFFFF?text=Story+Image+2",
+    "excerpt": "Aik aasar-e-qadeema ke mahir ki team sehra ki gehraiyon mein aik aise shehar ki talaash mein nikalti hai jo sadiyon se reet mein dafan hai. Kya woh usay dhoond payenge?",
+    "content": "Doctor Sara Khan ki team ne barson se gumshuda shehar 'Zumurrud' ki talaash mein khud ko waqf kar rakha tha. Un ke paas sirf qadeem makhtootaat aur kuch mubham ishaare the. Sehra ka safar intehai mushkil aur khatarnak tha, lekin un ka azm mazboot tha. Tez dhoop, reet ke toofan, aur pani ki kami un ke hausle past na kar saki. <br><br>Aik din, jab woh taqreeban himmat haar chuke the, Sara ko aik ajeeb-o-ghareeb patthar mila jis par na-maloom zubaan mein kuch likha hua tha. Mazeed khudai karne par, unhen aik bohat bari deewar ke aasar mile jo aik qadeem shehar ka hissa thi. Yeh Zumurrud ka shehar tha! Is daryaft ne duniya bhar ke aasar-e-qadeema ke mahireen ko hairan kar diya aur Sara ki team ne tareekh mein apna naam raqam kar liya."
+  },
+  {
+    "id": "story3",
+    "title": "Waqt Mein Safar",
+    "author": "Umar Farooq",
+    "date": "2024-09-05",
+    "image": "https://via.placeholder.com/400x250/3CB371/FFFFFF?text=Story+Image+3",
+    "excerpt": "Aik saans lene wala science daan aik aisi machine ijaad karta hai jo use waqt mein safar karne ki salahiyat deti hai, lekin har safar ke apne khatraat hotay hain.",
+    "content": "Professor Umar Farooq ka bachpan se aik khwab tha: waqt mein safar karna. Kayi saal ki mehnat aur research ke baad, us ne aakhirkar apni 'Chrono-Machine' mukammal kar li. Pehla safar usay 200 saal mustaqbil mein le gaya, jahan us ne aik aisi duniya dekhi jo technology mein bohat aage thi, lekin insaniyat ko bhi naye masail ka saamna tha. <br><br>Us ke baad, us ne maazi ka safar kiya, jahan woh qadeem tehzeebon ka gawah bana. Lekin har safar ke apne nateejay the. Waqt ki tareekh mein choti se choti tabdeeli bhi mustaqbil ko bohat zyada mutasir kar sakti thi. Umar ne jald hi seekh liya ke waqt mein safar karna aik bohat bari zimmedari thi, aur usay apne ikhtiyarat ko hikmat se istemal karna tha taakay woh tareekh ko tabah na kar de."
+  },
+  {
+    "id": "story4",
+    "title": "Samundar Ke Gehre Raaz",
+    "author": "Fatima Rizvi",
+    "date": "2024-08-20",
+    "image": "https://via.placeholder.com/400x250/FFD700/FFFFFF?text=Story+Image+4",
+    "excerpt": "Aik bahadur samundari explorer gehri samundari khalaon mein ek naye jeevan ki talaash mein nikalti hai. Kya use kuch anokha milta hai?",
+    "content": "Fatima Rizvi, aik junooni samundari mahir, hamesha se samundar ki gehraiyon ke raaz jan'na chahti thi. Usne apni tehqeeqati team ke saath aik modern submarine mein safar shuru kiya. Samundar ki satah se hazaaron feet neeche, wahan sirf andhera aur sardi thi. Lekin Fatima jaanti thi ke yahan woh makhlooqat chupi hui hain jin ka insani aankhon ne abhi tak mushahida nahin kiya. <br><br>Kayee din ki talaash ke baad, unhen aik chamakdar roshni nazar aayi. Jab woh qareeb gaye, to unhon ne aik aisi samundari dunya dekhi jo sirf sapno mein ho sakti thi. Azeeb-o-ghareeb chamakdar makhlooqat, narm roshniyon se bharay coral reefs, aur aik aisa ecosystem jo zameen par mojood kisi bhi cheez se mukhtalif tha. Yeh daryaft insani ilm ko samundar ke baray mein mukammal taur par badal degi."
+  }
+]
